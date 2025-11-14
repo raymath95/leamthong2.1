@@ -1,0 +1,5 @@
+{
+  "name": " Fertilizer Sales Trackers",
+  "description": "An intelligent tool to track and analyze YVP fertilizer sales by uploading sales data images. The application uses AI to read data, calculates total sales, and provides powerful analytics dashboards for ranking and growth tracking across 12 regions and 12 months.",
+  "requestFramePermissions": []
+}
